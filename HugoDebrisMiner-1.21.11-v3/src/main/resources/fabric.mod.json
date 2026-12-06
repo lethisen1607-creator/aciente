@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "hugo-debris-miner",
+  "version": "${version}",
+  "name": "Hugo SMP Ancient Debris Miner (Anti-Xray Bypass)",
+  "description": "Dao Netherrack xung quanh tang Y=14-15 de lo Ancient Debris vuot Anti-Xray, phim K bat/tat, chong ghost block, tu mua khang lua va binh XP.",
+  "authors": ["Hoangviet"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.hugosmp.debrisminer.DebrisMinerMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
